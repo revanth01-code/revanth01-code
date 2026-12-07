@@ -36,13 +36,23 @@ Document intelligence API — drop in any corpus, get grounded answers with sour
 
 ---
 
+## ML Work
+
+**[ML-Pracs](https://github.com/revanth01-code/ML-Pracs-.git)**
+
+Ongoing collection of ML practice notebooks and small models — classic algorithms, data prep, and model-fitting exercises done alongside coursework.
+
+---
+
 ## Stack
 
-AI: `LangChain` `LangGraph` `Groq` `Gemini` `HuggingFace` `ChromaDB` `FAISS` `RAG` `MCP`
+AI: `LangChain` `LangGraph` `Groq` `Gemini` `HuggingFace` `ChromaDB` `FAISS` `RAG` `MCP` `Gen AI`
 
-Full-stack: `React 18` `Next.js` `Node.js` `FastAPI` `PostgreSQL` `MongoDB` `Supabase` `Tailwind`
+Full-stack: `React 18` `Next.js` `Node.js` `FastAPI` `PostgreSQL` `MongoDB` `Supabase`
 
-Infra: `BullMQ` `Redis` `Socket.IO` `Docker` `Vercel` `Render`
+Infra: `Vercel` `Render`
+
+Programming: `Python` `JavaScript`
 
 ---
 
