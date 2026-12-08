@@ -36,7 +36,41 @@ Document intelligence API — drop in any corpus, get grounded answers with sour
 
 ---
 
+## Earlier Builds
+
+A rough chronology of how I got here. Each one taught me the thing the next one needed.
+
+**[Wikipedia Search Application](https://revanth01-code.github.io/wikipedia-search-application/) &nbsp;·&nbsp; [GitHub](https://github.com/revanth01-code/wikipedia-search-application.git)**
+
+My first proper web app — plain HTML, CSS, and JavaScript hitting the Wikipedia API and rendering results live. No framework to lean on, so the fundamentals had to actually stick.
+
+**Twitter Clone Backend API &nbsp;·&nbsp; [GitHub](https://github.com/revanth01-code/twitter-auth-clone.git)**
+
+A backend-only build — authentication, routing, and a data model for a Twitter-style API. The project where I moved from "making a page work" to "making a server behave correctly."
+
+**[Money Manager](https://money-manager-liard-two.vercel.app/) &nbsp;·&nbsp; [GitHub](https://github.com/revanth01-code/moneyManager)**
+
+My first real React app, built with Create React App and deployed on Vercel. Basic income/expense tracking — the project where state management finally clicked.
+
+**[ATS Resume Analyzer](https://atsresumeproject.netlify.app/) &nbsp;·&nbsp; [GitHub](https://github.com/revanth01-code/ATS-Resume-Project)**
+
+My first full-stack build with separate frontend and backend. Parses resumes and scores them the way applicant tracking systems do — the project where frontend and backend finally had to talk to each other properly.
+
+**[Question Generator](https://revanth-code-questions-generator.hf.space/) &nbsp;·&nbsp; [GitHub](https://github.com/revanth01-code/questions_generator)**
+
+My first AI-integrated app — Google Gemini + Gradio, deployed on Hugging Face Spaces. Paste any study material and get MCQs, short-answer, or interview-style questions back.
+
+**AI-Powered Interview Assistant &nbsp;·&nbsp; [GitHub](https://github.com/revanth01-code/AI-Powered-Interview-Assistant)**
+
+A MERN-stack build for mock interview practice, with a proper split between backend and frontend. The last stop before the agent-based, production-minded work above.
+
+---
+
 ## ML Work
+
+**Gemini API Foundations**
+
+Where the LLM journey started — wiring up the Gemini API from scratch in Colab and Jupyter. Most of the real learning came from debugging: API quota exhaustion, wrong model names, and the Python path/file-format errors that never show up in tutorials.
 
 **[ML-Pracs](https://github.com/revanth01-code/ML-Pracs-.git)**
 
@@ -48,7 +82,7 @@ Ongoing collection of ML practice notebooks and small models — classic algorit
 
 AI: `LangChain` `LangGraph` `Groq` `Gemini` `HuggingFace` `ChromaDB` `FAISS` `RAG` `MCP` `Gen AI`
 
-Full-stack: `React 18` `Next.js` `Node.js` `FastAPI` `PostgreSQL` `MongoDB` `Supabase`
+Full-stack: `HTML` `CSS` `React 18` `Next.js` `Node.js` `FastAPI` `PostgreSQL` `MongoDB` `Supabase` `MERN Stack`
 
 Infra: `Vercel` `Render`
 
